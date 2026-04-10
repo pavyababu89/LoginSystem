@@ -1,0 +1,19 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.log
+
+# Python / Django
+venv/
+__pycache__/
+*.pyc
+config/db.sqlite3
+
+# Environment files
+.env
+
+# Editor files
+.vscode/
+.idea/
+.DS_Store
